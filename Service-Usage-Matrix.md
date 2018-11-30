@@ -1,6 +1,6 @@
 When logged in to the viewer-admin, open the menu-item Gegevensregister -> Service Gebruiks Matrix to see an overview of which attribute sources are used by which layers in an application.
 
-To use this information in your own reporting, since version v4.6.4 you can request structured information from the flamingo configuration database as follows:
+To use this information in your own reporting, since version v4.6.4 you can request structured information from the Tailormap configuration database as follows:
 
 `/viewer-admin/action/serviceUsageMatrix/json`
 

@@ -1,16 +1,16 @@
-Follow the following steps to set up Flamingo4 using MS SQL server (only works for 4.2)
+Follow the following steps to set up Tailormap using MS SQL server (only works for 4.2)
 == SQL Server ==
-1. Create a user (for example: flamingo)
+1. Create a user (for example: Tailormap)
 
-2. Create a database owned by this user (for example, also named flamingo)
+2. Create a database owned by this user (for example, also named Tailormap)
 
 3. Run the following scripts (with the created user):
 
-[[create objects | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/01_flamingo_mssql_create_objects.zip]]
+[[create objects | http://svn.Tailormap-mc.org/trac/attachment/wiki/UseMSSQL/01_Tailormap_mssql_create_objects.zip]]
 
-[[Data | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/02_flamingo_mssql_data.zip]]
+[[Data | http://svn.Tailormap-mc.org/trac/attachment/wiki/UseMSSQL/02_Tailormap_mssql_data.zip]]
 
-[[Constraints | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/03_flamingo_mssql_create_constraints.zip]]
+[[Constraints | http://svn.Tailormap-mc.org/trac/attachment/wiki/UseMSSQL/03_Tailormap_mssql_create_constraints.zip]]
 
 
 == Tomcat ==

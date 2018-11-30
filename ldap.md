@@ -1,4 +1,4 @@
-# LDAP JNDIRealm in Tomcat voor Flamingo
+# LDAP JNDIRealm in Tomcat voor Tailormap
 ## Inleiding LDAP
 LDAP slaat personen, groepen en rollen op volgens een zelfde stramien. Het is altijd een reeks van attributen met waarden, de volgorde is relevant. Elk attribuut heeft een betekenis. LDAP kent er hier heel veel van, maar de volgende zijn het belangrijkst.
 
@@ -47,7 +47,7 @@ Soms kan/moet aangegeven worden dat alleen binnen een bepaalde groep gezocht moe
 Via de context van een tomcat applicatie kan ingeregeld worden hoe bij inloggen opgezocht moet worden of de gebruiker het juiste wachtwoord invuld en welke rollen bij zijn inlog horen.
 Het volgende xml-blok moet worden toegevoegd:
 
-![LDAP configuratie](http://files.b3p.nl/flamingo/LDAP.png)
+![LDAP configuratie](http://files.b3p.nl/Tailormap/LDAP.png)
 
 
 ### Authenticatie
@@ -83,9 +83,9 @@ Bij de configuratie moet wel rekening worden gehouden dat meestal bij het defini
 Via [1] en [2] komt dus de zelfde rol binnen, maar de schrijfwijze is anders. Dit heeft consequenties voor de configuratie later.
 
 
-## Rechten in Flamingo
-De gebruiker komt na authenticatie en autorisatie aan bij Flamingo. Daar worden de rollen vergeleken met de beschikbare gebruikersgroepen. Een standaard gebruikersgroep is ExtendedUser. Als in de vorige paragraaf als commonRole ExtendedUser is gebruikt dan is er een match en krijgt de gebruiker de bijbehorende rechten.
-Het is ook mogelijk andere groepen in Flamingo aan te maken en dan dus ook vegelijkbare rollen via LDAP toe te wijzen.
+## Rechten in Tailormap
+De gebruiker komt na authenticatie en autorisatie aan bij Tailormap. Daar worden de rollen vergeleken met de beschikbare gebruikersgroepen. Een standaard gebruikersgroep is ExtendedUser. Als in de vorige paragraaf als commonRole ExtendedUser is gebruikt dan is er een match en krijgt de gebruiker de bijbehorende rechten.
+Het is ook mogelijk andere groepen in Tailormap aan te maken en dan dus ook vegelijkbare rollen via LDAP toe te wijzen.
 
 B3Partners
 29-8-2017

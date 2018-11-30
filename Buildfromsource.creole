@@ -3,7 +3,7 @@ Before building from source you must install a commandline git client and Apache
 === Getting the code ===
 
 Getting the code is easily done by the following command.
-{{{git clone git@github.com:flamingo-geocms/flamingo.git}}}
+{{{git clone git@github.com:Tailormap-geocms/Tailormap.git}}}
 
 === Building ===
 

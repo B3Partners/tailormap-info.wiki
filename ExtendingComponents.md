@@ -12,7 +12,7 @@ Don't forget to add or modify your [`components.json`](Use-3rd-party-components)
 
 #### Sprite
 
-If you want to use the original sprite images of a component (buuton) you can override the `getBaseClass()` function of [`Component.js`](https://github.com/flamingo-geocms/flamingo/blob/master/viewer/src/main/webapp/viewer-html/components/Component.js) to return the name of the class you are extending (instead of the classname). For example, extending the Edit component:
+If you want to use the original sprite images of a component (buuton) you can override the `getBaseClass()` function of [`Component.js`](https://github.com/Tailormap-geocms/Tailormap/blob/master/viewer/src/main/webapp/viewer-html/components/Component.js) to return the name of the class you are extending (instead of the classname). For example, extending the Edit component:
 
 ```javascript
 /**

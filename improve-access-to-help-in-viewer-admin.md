@@ -1,8 +1,8 @@
 # Overview
-Currently the component help is held in one file: [help.html](https://github.com/flamingo-geocms/flamingo/blob/master/viewer-admin/src/main/webapp/resources/html/help.html), this file is hard to maintain (as it is not side-by-side with the component code and is a monolithic structure) and does not provide help for [custom (3rd party) components](Use-3rd-party-components)
+Currently the component help is held in one file: [help.html](https://github.com/Tailormap-geocms/Tailormap/blob/master/viewer-admin/src/main/webapp/resources/html/help.html), this file is hard to maintain (as it is not side-by-side with the component code and is a monolithic structure) and does not provide help for [custom (3rd party) components](Use-3rd-party-components)
 
 # Functional changes
-* The component help in the viewer-admin will come from an external site and will be up-to-date. Alternatively, if the deployment prevents internet access, helpfiles may be packaged and deployed on the Flamingo server as a webdirectory. 
+* The component help in the viewer-admin will come from an external site and will be up-to-date. Alternatively, if the deployment prevents internet access, helpfiles may be packaged and deployed on the Tailormap server as a webdirectory. 
 * Help will be available for 3rd-party components and extensions
 
 # Technical changes
@@ -24,7 +24,7 @@ We foresee no incompatibility issues with older versions. All the old configurat
 
 ## Implementation
 
-implementation started in [PR #675](https://github.com/flamingo-geocms/flamingo/pull/675)
+implementation started in [PR #675](https://github.com/Tailormap-geocms/Tailormap/pull/675)
 
 ### naming convention
 The following naming convention should be used for pages: `package_class.md` dots in the package name should be replaced with underscores.

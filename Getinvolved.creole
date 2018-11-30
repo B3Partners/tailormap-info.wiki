@@ -1,10 +1,10 @@
 === Mailing lists ===
 
-There are 2 mailing lists for flamingo-mc. See the [[Mailinglist page|MailingLists]] for details.
+There are 2 mailing lists for Tailormap-mc. See the [[Mailinglist page|MailingLists]] for details.
 
 === Bug Tracker ===
-Users can contribute to this open source project by reporting bugs. For Flamingo 4 we use Git to manage bugs, issues and new features. If you found a bug or you like to see a feature implemented in Flamingo 4, please report it in [[Issues | http://github.com/flamingo-geocms/flamingo/issues]].
+Users can contribute to this open source project by reporting bugs. For Tailormap we use Git to manage bugs, issues and new features. If you found a bug or you like to see a feature implemented in Tailormap, please report it in [[Issues | http://github.com/Tailormap-geocms/Tailormap/issues]].
 
 === Developers Guide ===
-If you want to get involved as a Developer then you could start with getting the project up and running by building Flamingo 4 from source. See the [[Buildfromsource]] page for details.
+If you want to get involved as a Developer then you could start with getting the project up and running by building Tailormap from source. See the [[Buildfromsource]] page for details.
 Actual code contributions can be submitted via Pull Requests. To become a committer one has to be introduced for acceptation by the PMC.

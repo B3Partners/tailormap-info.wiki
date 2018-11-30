@@ -19,9 +19,9 @@ The Good: After updating to 4.3 you don't have to execute scripts on the databas
 ### Update from 4.2 to 4.3
 Updating the database to the new version can be done with the following script:
 
-[Postgres update 4.2 > 4.3](http://github.com/flamingo-geocms/flamingo/releases/download/v4.3/pg_update_4.2_to_4.3.sql)
+[Postgres update 4.2 > 4.3](http://github.com/Tailormap-geocms/Tailormap/releases/download/v4.3/pg_update_4.2_to_4.3.sql)
 
-[Oracle update 4.2 > 4.3](http://github.com/flamingo-geocms/flamingo/releases/download/v4.3/ora_update_4.2_to_4.3.sql)
+[Oracle update 4.2 > 4.3](http://github.com/Tailormap-geocms/Tailormap/releases/download/v4.3/ora_update_4.2_to_4.3.sql)
 
 
 ### Update from 4.2.1 to 4.3

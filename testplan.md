@@ -1,14 +1,14 @@
-# Flamingo-MC testplan
+# Tailormap-MC testplan
 
 ''work in progress''
 
 ## Requirements
 
-- A PostgreSQL database to use as the Flamingo configuration schema
-- An Oracle database to use as the Flamingo configuration schema
-- Flamingo-MC installed on a test server
+- A PostgreSQL database to use as the Tailormap configuration schema
+- An Oracle database to use as the Tailormap configuration schema
+- Tailormap-MC installed on a test server
 - A Postgis datasource, it is important that the dataset provides
-  for the possibility to create joins and relates in Flamingo. Make sure
+  for the possibility to create joins and relates in Tailormap. Make sure
   that the data has a primary key, ideally data should not be privacy
   sensitive.
 - A geoserver instance configured to serve WMS/WFS of some map layers 
@@ -29,7 +29,7 @@ Below are some constraints for this plan.
 
 ## Reporting issues
 
-Issues should be reported in the [Github tracker](https://github.com/flamingo-geocms/flamingo/issues)
+Issues should be reported in the [Github tracker](https://github.com/Tailormap-geocms/Tailormap/issues)
 using the provided template. Note that some requested fields in the
 template may not be useful as part of your report, eg. a server log may be
 useless in solving a browser specific issue and detailed browser information
@@ -38,7 +38,7 @@ version or vendor.
 
 ## Initial tests and checks
 
-These should be done as part of the Flamingo installation and both Oracle
+These should be done as part of the Tailormap installation and both Oracle
 and PostgreSQL databases. The goal of these tests is to determine if the
 installation is error-free and the automatic database initialisation works
 as expected.
@@ -50,7 +50,7 @@ Check that the `viewer.log` and `viewer-admin.log` are error free.
 ### configuration database is functional
 
 Check that the configuration database is functional and contains the proper
-tables after starting Flamingo.
+tables after starting Tailormap.
 
 ### Can login as admin
 

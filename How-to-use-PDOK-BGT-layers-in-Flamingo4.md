@@ -1,6 +1,6 @@
-**Sinds versie 4.8.0 heeft Flamingo ondersteuning voor WMTS, onderstaande informatie is alleen voor oudere versies.** zie: [[WMTS-support]]
+**Sinds versie 4.8.0 heeft Tailormap ondersteuning voor WMTS, onderstaande informatie is alleen voor oudere versies.** zie: [[WMTS-support]]
 
-PDOK heeft niet de TMS urls gepubliceerd (wel de WMTS), maar TMS lagen zijn wel beschikbaar in de PDOK viewer dus die kunnen we ook in Flamingo gebruiken. De volgende urls zijn beschikbaar
+PDOK heeft niet de TMS urls gepubliceerd (wel de WMTS), maar TMS lagen zijn wel beschikbaar in de PDOK viewer dus die kunnen we ook in Tailormap gebruiken. De volgende urls zijn beschikbaar
 
  - http://geodata.nationaalgeoregister.nl/tms/1.0.0/bgtachtergrond@EPSG:28992:16@png8
  - http://geodata.nationaalgeoregister.nl/tms/1.0.0/bgtstandaard@EPSG:28992:16@png8
@@ -9,7 +9,7 @@ PDOK heeft niet de TMS urls gepubliceerd (wel de WMTS), maar TMS lagen zijn wel 
  
  zie ook: http://geodata.nationaalgeoregister.nl/tms/1.0.0/
  
-Gebruik de volgende parameters om deze (bgtachtergrond) in Flamingo te laden:
+Gebruik de volgende parameters om deze (bgtachtergrond) in Tailormap te laden:
 
 |     |     |
 | --- | --- |
@@ -24,7 +24,7 @@ Gebruik de volgende parameters om deze (bgtachtergrond) in Flamingo te laden:
 |Coordinate Reference System:|EPSG:28992   |
 |Image extension     |png8   |
 
-![screenshot](How-to-use-PDOK-BGT-layers-in-Flamingo4.png)
+![screenshot](How-to-use-PDOK-BGT-layers-in-Tailormap.png)
 
 NB. anders dan de WMTS biedt TMS geen feature info
 

@@ -37,7 +37,7 @@ You can add ` -l rel-perform.log` to create a logfile.
 
 * Go to github, klik on the releases link. At the top there is a non release tag. Edit the Tag and add some text
 
-* Rename the built war's that can be found in `./flamingo/viewer/target/` and `./flamingo/viewer-admin/target/` (remove the version number) and drop them in the upload box.
+* Rename the built war's that can be found in `./Tailormap/viewer/target/` and `./Tailormap/viewer-admin/target/` (remove the version number) and drop them in the upload box.
 
 * Publish the release by pressing the button.
 

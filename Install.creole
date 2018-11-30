@@ -1,16 +1,16 @@
-Short manual for installing Flamingo4
+Short manual for installing Tailormap
 
-=== 0. Download Flamingo ===
-Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. The releases can be found here: [[Releases|http://github.com/flamingo-geocms/flamingo/releases]]
+=== 0. Download Tailormap ===
+Download the version of Tailormap of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. The releases can be found here: [[Releases|http://github.com/Tailormap-geocms/Tailormap/releases]]
 
-(Older versions can be found here: [[Archive|http://svn.flamingo-mc.org/trac/wiki/Download]]. )
+(Older versions can be found here: [[Archive|http://svn.Tailormap-mc.org/trac/wiki/Download]]. )
 
 The release contains:
 * 2 .war-files
  ** viewer-admin.war: The administrative application.
  ** viewer.war: The viewer application
 
-**When the version of Flamingo is 4.3 or later, only 2 war files are zipped. The following is not zipped any more.**
+**When the version of Tailormap is 4.3 or later, only 2 war files are zipped. The following is not zipped any more.**
 
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please see [[Update]]
@@ -53,17 +53,17 @@ In the packaged zip, there is a directory called "database", which contains scri
 
 1. Create a user in the Postgres instance
 
-{{{CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB;}}}
+{{{CREATE USER Tailormap WITH PASSWORD 'secret' CREATEDB;}}}
 
 2. Login with that created user to make sure all objects created are owned by this user. You can do this by using
 
-{{{SET SESSION AUTHORIZATION flamingo4;}}}
+{{{SET SESSION AUTHORIZATION Tailormap;}}}
 
 3. Create a Database:
 
-{{{CREATE DATABASE flamingo4;}}}
+{{{CREATE DATABASE Tailormap;}}}
 
-**Skip the next steps (4 and 5) when the version is 4.3 or later. All the needed Database objects are created when the application is started. Also a default admin user is created. Username: 'admin' Password: 'flamingo' Don't forget to change it! **
+**Skip the next steps (4 and 5) when the version is 4.3 or later. All the needed Database objects are created when the application is started. Also a default admin user is created. Username: 'admin' Password: 'Tailormap' Don't forget to change it! **
 
 4. Execute downloaded script (in "database" directory).
 
@@ -78,9 +78,9 @@ ToDo
 
 **MSSQL**
 
-1. Create a user (for example: flamingo)
+1. Create a user (for example: Tailormap)
 
-2. Create a database owned by this user (for example, also named flamingo)
+2. Create a database owned by this user (for example, also named Tailormap)
 
 **Skip the next steps when the version is 4.3 or later**
 
@@ -92,7 +92,7 @@ For more details see:
 * For MS SQL server: [[UseMSSQL]]
 
 === 3. Prepare Tomcat ===
-Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flamingo/deps.zip]]
+Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/Tailormap/deps.zip]]
 
 1. In the 'unzipped deps' you'll find 2 .jar files in: debs/lib/ Copy all files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
 
@@ -106,10 +106,10 @@ Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flam
 	name="jdbc/geo_viewer"
 	auth="Container"
 	type="javax.sql.DataSource"
-	username="flamingo4"
+	username="Tailormap"
 	password="secret"
 	driverClassName="org.postgresql.Driver"
-	url="jdbc:postgresql://localhost:5432/flamingo4"
+	url="jdbc:postgresql://localhost:5432/Tailormap"
 	maxActive="40"
 	validationQuery="select 1"
 	timeBetweenEvictionRunsMillis="30000"
@@ -124,7 +124,7 @@ Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flam
 	name="jdbc/geo_viewer"
 	auth="Container"
 	type="javax.sql.DataSource"
-	username="flamingo"
+	username="Tailormap"
 	password="secret"
 	driverClassName="oracle.jdbc.OracleDriver"
 	url="jdbc:oracle:thin:@serverl:1526/PNBT"
@@ -158,6 +158,6 @@ Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flam
 === 5. Test application ===
 1. Open a webbrowser and go to the page: http://<tomcathost>:<tomcatport>/viewer-admin
 
-2. A login page is shown. If flamingo 4.3 or later is installed the default password is 'flamingo' and the username 'admin'. **DON'T FORGET TO CHANGE** When using a earlier version of Flamingo you have created the password in one of the steps mentioned earlier.
+2. A login page is shown. If Tailormap.3 or later is installed the default password is 'Tailormap' and the username 'admin'. **DON'T FORGET TO CHANGE** When using a earlier version of Tailormap you have created the password in one of the steps mentioned earlier.
 
 3. If you can't login, properly something is wrong... Check the log file 'geo-viewer-admin.log' in the <catalina-base>/log directory.
