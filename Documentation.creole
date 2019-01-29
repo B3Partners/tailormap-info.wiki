@@ -18,32 +18,13 @@
 
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
 
-* [[SLD support for Tailormap | http://svn.Tailormap-mc.org/trac/wiki/SLD_Support_en]] (also available in [[Dutch | http://svn.Tailormap-mc.org/trac/wiki/SLD_Support_en]])
 * [[Search configuration | SearchConfiguration]]
 * [[Rounded corners toolbar | Rounded-Corners-Toolbar]]
 * [[Give the map a border | mapBorder ]]
-* [[Make a login link | loginTailormapViewer ]]
+* [[Make a login link | loginFlamingoViewer ]]
 * [[Graphs and charts | Configure-graphs-and-charts]]
 * [[Use cyclomedia globespotter | useGlobespotter ]]
 * [[Secure an application | secure-application]]
-* [[viewer-admin tutorial | https://sites.google.com/site/wikiTailormap/home ]] (Dutch): Made by André Weijmer of Province Overijssel
-* [[ Geoserver tutorial | http://source.b3partners.nl/Tailormap/Documentation/prvGLD_GeoServer_v1.docx ]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
-* [[Geoserver handleiding (detailed) | http://source.b3partners.nl/Geoserver/Geoserver handleiding services, bronnen, lagen en stijlen.pdf]] (dutch): Made by B3Partners
-* [[Geoserver handleiding SLD's | http://source.b3partners.nl/Geoserver/Geoserver handleiding SLD's.pdf]] (dutch): Made by B3Partners
-* [[SLD reference sheet| http://source.b3partners.nl/Geoserver/Hulpmiddelen SLD.pdf]] (dutch): Made by B3Partners
-* [[Applicatie tutorial | http://source.b3partners.nl/Tailormap/Documentation/prvGLD_Tailormap_nieuwe_Webmap_v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
-* [[FME2PostGIS tutorial | http://source.b3partners.nl/Tailormap/Documentation/prvGLD_FME2postgis.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
-* [[Hoe om te gaan met een schemaupdate in DB|http://source.b3partners.nl/Tailormap/Documentation/prvGLD_Tailormap_FC_vervangen_in_postgis_met_gewijzigd_schema.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Mail configuration | MailConfiguration]] How to configure the settings for mailing (used for printing and monitoring of services)
 * [[force Internet Explorer rendering engine]]
-* [[How to configure the edit component | http://source.b3partners.nl/Tailormap/Documentation/Handleiding Edittool.pdf]]  (dutch): Made by B3Partners
-* [[How to configure Globespotter in Tailormap (detailed) | http://source.b3partners.nl/Tailormap/Documentation/Handleiding globespotter.pdf]] (dutch): Made by B3Partners
-* [[How to configure the search component in Tailormap | http://source.b3partners.nl/Tailormap/Documentation/Handleiding Zoekercomponent in Tailormap.pdf]] (dutch): Made by B3Partners
-* [[How to use PDOK BGT layers in Tailormap]] (dutch)
 * [[HTTPS required while using geolocation in Chrome 50 | HTTPS-required-while-using-geolocation-in-Chrome-50]]
-* [[How to configure the overview (overzichtskaart) component in Tailormap | http://source.b3partners.nl/Tailormap/Documentation/Handleiding Tailormap Overzichtskaart.pdf]] (dutch): Made by B3Partners
-* [[How to configure the LayerSwitch component in Tailormap | http://source.b3partners.nl/Tailormap/Documentation/Handleiding Tailormap LayerSwitch.pdf]] (dutch): Made by B3Partners
-* [[How to configure Simple Filter component in Tailormap | http://source.b3partners.nl/Tailormap/Documentation/Handleiding Tailormap Simple Filter.pdf]] (dutch): Made by B3Partners
-* [[Tailormap Applicatiebeheer handleiding| http://source.b3partners.nl/Tailormap/Documentation/Handleiding Tailormap applicatiebeheer.pdf]] (dutch): Made by B3Partners
-* [[Tailormap Beheer toegang handleiding| http://source.b3partners.nl/Tailormap/Documentation/Handleiding Tailormap Beheer toegang.pdf]] (dutch): Made by B3Partners
-* [[Tailormap Gegevensbeheer handleiding| http://source.b3partners.nl/Tailormap/Documentation/Handleiding Tailormap gegevensregister.pdf]] (dutch): Made by B3Partners
