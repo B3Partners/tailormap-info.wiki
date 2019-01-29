@@ -1,5 +1,3 @@
-== User guides ==
-
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
 
 * [[Search configuration | SearchConfiguration]]
