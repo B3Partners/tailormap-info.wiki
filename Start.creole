@@ -1,10 +1,13 @@
 === Download and Install ===
 To get started with Tailormap download the binaries and follow the [/wiki/Install installation documentation]. The releases can be found here: [[Releases|http://github.com/Tailormap-geocms/Tailormap/releases]]
 
-(Older versions can be found here: http://svn.Tailormap-mc.org/trac/wiki/Download|Archive)
-
-=== Build your own ===
-If you want to change things in the code or build your own version you can download the code with a GIT client. See https://github.com/Tailormap-geocms/Tailormap
-
-More info about building from source can be found [[Build from source | BuildFromSource]] page.
+=== Use Docker for quick start ===
+# install docker on your OS, Linux or Windows
+# run docker image of Tailormap:
+   ** docker run b3partners/tailormap
+   ** (wait for installation to finish)
+# start browser and type:
+	localhost:8080
+# choose viewer or viewer-admin
+# start experimenting
 
