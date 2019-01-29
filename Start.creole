@@ -1,5 +1,5 @@
 === Download and Install ===
-To get started with Tailormap download the binaries and follow the [/wiki/Install installation documentation]. The releases can be found here: [[Releases|http://github.com/Tailormap-geocms/Tailormap/releases]]
+To get started with Tailormap download the binaries and follow the [[Installation documentation | Install]]. The releases can be found here: [[Releases|http://github.com/Tailormap-geocms/Tailormap/releases]]
 
 === Use Docker for quick start ===
 # install docker on your OS, Linux or Windows
