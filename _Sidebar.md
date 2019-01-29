@@ -2,5 +2,5 @@ Here are some useful links:
 
 * [[Installation guide | InstallationGuide]]
 * [[Technical guides | TechnicalGuides]]
-* [[Mailing lists | MailingLists]]
+* [[Mailing list | MailingLists]]
 
