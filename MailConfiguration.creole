@@ -8,6 +8,6 @@ mail.smtp.host="<smtp_server_to_be_used>"
 />        
 }}}
 
-Download http://files.b3p.nl/Flamingo/javax.mail.jar and put the jar in tomcat/lib folder. Restart tomcat.
+Download http://files.b3p.nl/flamingo/javax.mail.jar and put the jar in tomcat/lib folder. Restart tomcat.
 
 In the viewer-admin/layoutmanager configure the printcomponent as desired.
