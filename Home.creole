@@ -3,6 +3,6 @@ Tailormap is an open source geo content management solution. Tailormap is based 
 Here are some useful links:
 
 *[[Start]]
-*[[Documentation]]
+*[[Technical guides | TechnicalGuides]]
 *[[Mailing lists | MailingLists]]
 *[[About Tailormap|About]]
