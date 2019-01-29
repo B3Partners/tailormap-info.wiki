@@ -8,4 +8,4 @@ Tailormap is built by B3Partners based on Flamingo with its own appearance. B3Pa
 
 B3Partners will continue to make regular Flamingo releases in the future. Existing Flamingo users can, as now, download new releases and use them themselves. These users must make arrangements themselves for support and maintenance if there is a need for that. Customers of B3Partners with a support and maintenance contract will eventually be transferred to Tailormap; with contract extension an attractive offer will be made.
 
-B3Partners is proud that the Netherlands can make an innovative contribution to the international GIS world with Tailormap. We believe that Tailormap does better than ArcGIS Online or GeoNode. We would like to show you more at [[https://www.tailormap.com/ | tailormap.com]].
+B3Partners is proud that the Netherlands can make an innovative contribution to the international GIS world with Tailormap. We believe that Tailormap does better than ArcGIS Online or GeoNode. [[https://www.tailormap.com/|tailormap.com]]would like to show you more at [[https://www.tailormap.com/|tailormap.com]].
