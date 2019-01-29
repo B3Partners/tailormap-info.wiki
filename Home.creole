@@ -1,7 +1,5 @@
 Tailormap is an open source geo content management solution. Tailormap is based on [[Flamingo GeoCMS | https://github.com/flamingo-geocms/flamingo]] but is adapted for international use. It allows non-technical administrators to manage the way geospatial data is published in the Tailormap web-viewer. The web based viewer can be configured by dragging and dropping components in a layout.
 
-The Wiki is getting more complete every day. Because the project is founded in the Netherlands, some documentation is still in Dutch. Our intention is to complete the Wiki with English documentation. Any help is appreciated. 
-
 Here are some useful links:
 
 *[[Start]]
