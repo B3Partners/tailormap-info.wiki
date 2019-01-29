@@ -1,0 +1,1 @@
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/2.0/nl/"><img alt="Creative Commons-Licentie" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/2.0/nl/88x31.png" /></a><br />Dit werk valt onder een <a rel="license" href="http://creativecommons.org/licenses/by-sa/2.0/nl/">Creative Commons Naamsvermelding-GelijkDelen 2.0 Nederland-licentie</a>.
