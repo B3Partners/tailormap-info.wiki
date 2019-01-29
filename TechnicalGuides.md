@@ -9,3 +9,10 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[Mail configuration | MailConfiguration]] How to configure the settings for mailing (used for printing and monitoring of services)
 * [[force Internet Explorer rendering engine]]
 * [[HTTPS required while using geolocation in Chrome 50 | HTTPS-required-while-using-geolocation-in-Chrome-50]]
+* [[Data directory | Data-directory ]]
+* [[HowtoStandaloneViewer]]
+* [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
+* [[UseMSSQL]] Setting up a MS SQL Server database with example data]
+* [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest
+* [[WMTS support]]
+
