@@ -1,6 +1,7 @@
 == Documentation ==
 * [[Data directory | Data-directory ]]
 * [[Installation documentation | Install]]
+* [[User guides | UserGuides]]
 * [[HowtoStandaloneViewer]]
 * [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
 * [[UseMSSQL]] Setting up a MS SQL Server database with example data]
