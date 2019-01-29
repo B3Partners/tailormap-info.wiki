@@ -1,5 +1,5 @@
 * [[Installation documentation | Install]]
-* [[User guides | UserGuides]]
+* [[Technical guides | TechnicalGuides]]
 * [[Service Usage Matrix]]
 
 * [[Data directory | Data-directory ]]
