@@ -1,16 +1,10 @@
 == Documentation ==
 * [[Data directory | Data-directory ]]
 * [[Installation documentation | Install]]
-* [[Use LDAP/AD for authentication | ldap]]
-* [[Update documentation | Update]]
 * [[HowtoStandaloneViewer]]
 * [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
 * [[UseMSSQL]] Setting up a MS SQL Server database with example data]
 * [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest
-* [[Use-3rd-party-components]] Configure Tailormap to use 3rd party components
-* [[JSDoc]] Generate JavaScript documentation with JSDoc tags
-* [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x
-* [[Release]] How to make a release
 * [[Developer corner]]
 * [[Service Usage Matrix]]
 * [[WMTS support]]
