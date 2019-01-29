@@ -15,4 +15,5 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[UseMSSQL]] Setting up a MS SQL Server database with example data]
 * [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest
 * [[WMTS support]]
+* [[Service Usage Matrix]]
 
