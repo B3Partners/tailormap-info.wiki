@@ -2,10 +2,3 @@
 * [[Technical guides | TechnicalGuides]]
 * [[Service Usage Matrix]]
 
-* [[Data directory | Data-directory ]]
-* [[HowtoStandaloneViewer]]
-* [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
-* [[UseMSSQL]] Setting up a MS SQL Server database with example data]
-* [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest
-* [[Developer corner]]
-* [[WMTS support]]
