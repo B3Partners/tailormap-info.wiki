@@ -1,4 +1,4 @@
 * [[Installation documentation | Install]]
 * [[Technical guides | TechnicalGuides]]
-* [[Service Usage Matrix]]
+
 
